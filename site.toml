@@ -9,3 +9,23 @@ logo = "assets/logo.svg"
 shloka = "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु ।\nयुक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥"
 shloka_meaning = "For one measured in food, play, work, sleep and waking, yoga ends sorrow."
 shloka_source = "Bhagavad Gītā 6.17"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Lock, sleep, restart: one key each."
+more = "vishram is the power menu for Vyom: lock, suspend, log out, reboot and power off, one key each, with a 5-second countdown you can cancel for the final ones, and a warning about unsaved work."
+still = "assets/tour/still.webp"   # the panel alone, on M82 (until its tour is made)
+
+[[ideas]]
+title = "One key each"
+text = "Enter locks; s suspends, e logs out, b reboots, p powers off."
+icon = "keys"
+
+[[ideas]]
+title = "A countdown you can cancel"
+text = "Five seconds before anything final."
+icon = "shield"
+
+[[ideas]]
+title = "Warns about unsaved work"
+text = "Before it closes what you were working on."
+icon = "eye"
