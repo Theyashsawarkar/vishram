@@ -29,3 +29,33 @@ icon = "shield"
 title = "Warns about unsaved work"
 text = "Before it closes what you were working on."
 icon = "eye"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh vishram /home/yash/.cache/vayu-tours/wt-pub/vishram); times in seconds
+[tour]
+len = 29
+label = "A 29 second tour of vishram: every way out, one key, h and l to choose, a countdown you can cancel"
+
+[[tour.chapters]]
+t = 0
+name = "vishram"
+keys = []
+
+[[tour.chapters]]
+t = 6.0
+name = "Every way out, one key"
+keys = ["Super", "Shift", "P"]
+
+[[tour.chapters]]
+t = 10.8
+name = "h and l to choose"
+keys = ["h", "l"]
+
+[[tour.chapters]]
+t = 14.8
+name = "A countdown you can cancel"
+keys = ["b", "Esc"]
+
+[[tour.chapters]]
+t = 24.2
+name = "Install"
+keys = []
